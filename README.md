@@ -12,7 +12,7 @@
  <img align="left" src="the-broken-script-null.gif" alt="Description" width="400">
 
 <p align="center">
-   Arrow , Null , Mind (pref) — 17 ⸝⸝ <a href="https://arrowsdnilist.straw.page/" target="_blank">Basic Dni</a> 
+   Arrow , Null (pref) , Mind , 422 — 17 He/him⸝⸝ <a href="https://arrowsdnilist.straw.page/" target="_blank">Basic Dni</a> 
   <p align="center">
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
     <p align="center">
