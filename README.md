@@ -18,7 +18,7 @@
     <p align="center">
   (๑ᵔ⤙ᵔ๑) C+H always allowed & very encouraged unless stated otherwise.
     <p align="center">
-      ᰔ ── .✦ I am a yourmind/mindmanlol954 fictkin GO MY SORROWMIND YAOI!
+      ᰔ ── .✦ I am a yourmind/mindmanlol954 & Error422 fictkin . GO MY SORROWMIND YAOI!
       <p align="center">
         ── Forced to dc every 15 minutes #RestrictedHell
 </p>
