@@ -12,21 +12,22 @@
  <img align="left" src="sorrowmind" alt="Description" width="500">
 
 <p align="center">
-   Arrow , Null , Mind , 422 — 17 ⸝⸝ <a href="https://arrowsdnilist.straw.page/" target="_blank">Basic Dni</a> 
+   ⋆𐙚 ̊. Arrow/Null/Yourmind — 17 yrs old ⸝⸝ <a href="https://arrowsdnilist.straw.page/" target="_blank">Basic Dni</a> 
   <p align="center">
-  ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
+  ✦•┈๑⋅⋯ ⋯⋅๑┈•✦
     <p align="center">
-  (๑ᵔ⤙ᵔ๑) C+H always allowed & very encouraged unless stated otherwise.
+  ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧  C+H always allowed & very encouraged unless stated otherwise. w2i im typically offtab
     <p align="center">
-      ᰔ ── .✦ I am a yourmind/mindmanlol954 & Error422 fictkin . GO MY SORROWMIND YAOI!
+      ᰔ ── .✦ I am a yourmind/mindmanlol954 fictkin ♡ ︎Sorrowmind
       <p align="center">
-        ── Forced to dc every 15 minutes #RestrictedHell
+        ּ֯ . ❥ ּ֯ ┆  Forced to dc every 15 minutes #RestrictedHell
+         <p align="center">
+         .˚❆ . HUGE Minecraft horror mod enthusiast  
+
+       ㅤㅤㅤㅤ
 </p>
 <p align="center">
-<img src="circuit_integrity.png" alt="Project Logo" width="300" />
-
-<br clear="left"/>
-
+<img src="answer" alt="Project Logo" width="500" />
               
                
  
