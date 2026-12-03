@@ -9,7 +9,7 @@
   <p align="center">
     <img src="null" alt="Project Logo" width="300" />
 
- <img align="left" src="the-broken-script-null.gif" alt="Description" width="400">
+ <img align="left" src="sorrowmind" alt="Description" width="400">
 
 <p align="center">
    Arrow , Null (pref) , Mind , 422 — 17 He/him⸝⸝ <a href="https://arrowsdnilist.straw.page/" target="_blank">Basic Dni</a> 
