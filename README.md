@@ -23,8 +23,7 @@
         ּ֯ . ❥ ּ֯ ┆  Forced to dc every 15 minutes #RestrictedHell
          <p align="center">
          .˚❆ . HUGE Minecraft horror mod enthusiast  
-
-       ㅤㅤㅤㅤ
+ㅤㅤㅤ
 </p>
 <p align="center">
 <img src="answer" alt="Project Logo" width="500" />
