@@ -18,7 +18,9 @@
   <p align="center">
   ✦•┈๑⋅⋯ ⋯⋅๑┈•✦
     <p align="center">
-  C+H ALWAYS allowed & very encouraged unless stated otherwise. w2i im typically offtab. dont fear me im Chill
+  C+H ALWAYS allowed & very encouraged unless stated otherwise #CudcomfDat
+      <p align="center">
+        w2i im typically Offtab or busy
     <p align="center">
       Yourmind/MindManlol954 fictkin doubles r ok
       <p align="center">
