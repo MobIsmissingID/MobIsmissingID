@@ -10,13 +10,22 @@
 <p align="center">
    <a href="https://arrowsdnilist.straw.page/" target="_blank">Dni List</a> ⸝⸝ <a href="https://mobismissingid.atabook.org/" target="_blank">Atabook</a> ⸝⸝ <a href="https://sorrowmindyaoi.straw.page/" target="_blank">Strawpage</a>
   <p align="center">
+    ㅤ
+    <p align="center">
     He/him ⋮ 17 ⋮ Mc horror mod enthusiast
   <p align="center">
   ✦•┈๑⋅⋯ ⋯⋅๑┈•✦
+      <p align="center">
+    ㅤ
     <p align="center">
   C+H ALWAYS allowed & very encouraged unless stated otherwise #CudcomfDat
+        <p align="center">
       <p align="center">
         w2i im typically Offtab or busy
+        <p align="center">
+        ㅤ
+        <p align="center">
+        ✦•┈๑⋅⋯ ⋯⋅๑┈•✦
     <p align="center">
       Yourmind/MindManlol954 fictkin doubles r ok
       <p align="center">
