@@ -27,7 +27,7 @@
         <p align="center">
         ✦•┈๑⋅⋯ ⋯⋅๑┈•✦
     <p align="center">
-      Yourmind/MindManlol954 fictkin doubles r ok
+      Yourmind/MindManlol954 fictkin doubles iwc/dni
       <p align="center">
        Color my <a href="https://colormytree.me/2026/01M8YJB8XSGCB547V7EPEPTGPR" target="_blank">Tree</a> (˶ˆᗜˆ˵)
 
