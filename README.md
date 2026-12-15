@@ -12,17 +12,18 @@
  <img align="left" src="sorrowmind" alt="Description" width="500">
 
 <p align="center">
-   ⋆𐙚 ̊. Arrow/Null/Yourmind — 17 yrs old ⸝⸝ <a href="https://arrowsdnilist.straw.page/" target="_blank">Basic Dni</a> 
+   <a href="https://arrowsdnilist.straw.page/" target="_blank">Dni List</a> ⸝⸝ <a href="https://mobismissingid.atabook.org/" target="_blank">Atabook</a> ⸝⸝ <a href="https://sorrowmindyaoi.straw.page/" target="_blank">Strawpage</a>
+  <p align="center">
+    He/him ⋮ 17 ⋮ Mc horror mod enthusiast
   <p align="center">
   ✦•┈๑⋅⋯ ⋯⋅๑┈•✦
     <p align="center">
-  ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧  C+H always allowed & very encouraged unless stated otherwise. w2i im typically offtab
+  C+H ALWAYS allowed & very encouraged unless stated otherwise. w2i im typically offtab. dont fear me im Chill
     <p align="center">
-      ᰔ ── .✦ I am a yourmind/mindmanlol954 fictkin ♡ ︎Sorrowmind
+      Yourmind/MindManlol954 fictkin doubles r ok
       <p align="center">
-        ּ֯ . ❥ ּ֯ ┆  Forced to dc every 15 minutes #RestrictedHell
-         <p align="center">
-         .˚❆ . HUGE Minecraft horror mod enthusiast  
+       Color my <a href="https://colormytree.me/2026/01M8YJB8XSGCB547V7EPEPTGPR" target="_blank">Tree</a> (˶ˆᗜˆ˵)
+         
 ㅤㅤㅤ
 </p>
 <p align="center">
