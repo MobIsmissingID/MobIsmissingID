@@ -18,7 +18,7 @@
       <p align="center">
     ㅤ
     <p align="center">
-  C+H ALWAYS allowed & very encouraged unless stated otherwise #CudcomfDat
+  C+H allowed & very encouraged alwaaays!! even with friends #CudcomfDat
         <p align="center">
       <p align="center">
         w2i im typically Offtab or busy
