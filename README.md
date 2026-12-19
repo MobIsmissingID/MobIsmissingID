@@ -17,14 +17,16 @@
       <p align="center">
        They never got the chance to see it. Their curiosity was their downfall.      
         <p align="center">
-           ㅤ
+          And yours will be just the same. I'll bring you home just like I did the others.
           <p align="center">
-    He/him , 17 , Mc horror mod enthusiast
-  <p align="center">
-✦•┈๑⋅⋯ ⋯⋅๑┈•✦
-    <p align="center">
-  C+H allowed & very encouraged always, even with friends #CudcomfDat
-        <p align="center">
+            I'll give you a new life with them. Your hope won't save you this time.
+            <p align="center">
+              Their prayers meant nothing. And neither will yours.
+              <p align="center">
+                ㅤ
+                <p align="center">
+                ㅤ
+             ㅤ<img src="instability.png" alt="Project Logo" width="250" />
         <p align="center">
         ㅤ
     <p align="center">
@@ -32,6 +34,12 @@
        <img src="integrity.png" alt="Project Logo" width="400" />
     
 <p align="center">
+  He/him , 17 , Mc horror mod enthusiast
+  <p align="center">
+    C+H allowed & very encouraged always, even with friends #CudcomfDat
+    <p align="center">
+    ✦•┈๑⋅⋯ ⋯⋅๑┈•✦
+    <p align="center">
   A tad bit sensitive , i will hold grudges
   
   <p align="center">
