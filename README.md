@@ -29,7 +29,7 @@
     <p align="center">
       Yourmind/MindManlol954 fictkin doubles iwc/dni
       <p align="center">
-       Color my <a href="https://colormytree.me/2026/01M8YJB8XSGCB547V7EPEPTGPR" target="_blank">Tree</a> (˶ˆᗜˆ˵)
+       Go my Horror mod slop!
        <p align="center">
        <img src="quote.png" alt="Project Logo" width="300" />
     
