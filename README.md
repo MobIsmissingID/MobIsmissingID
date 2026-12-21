@@ -40,7 +40,7 @@
     <p align="center">
     ✦•┈๑⋅⋯ ⋯⋅๑┈•✦
     <p align="center">
-  A tad bit sensitive , i will hold grudges
+  Suspecting some type of disorder like BPD 😓 Might be very moody or distant im SO sorry
   
   <p align="center">
        <img src="decor2" alt="Project Logo" width="700" />
